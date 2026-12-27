@@ -2,7 +2,54 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://monicadamiao.com.br/</loc>
-    <lastmod>2026-03-01</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://monicadamiao.com.br/blog.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://monicadamiao.com.br/mente-agitada-caos-interno.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://monicadamiao.com.br/blog-bloqueios-emocionais.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://monicadamiao.com.br/onovoeu.html</loc>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://monicadamiao.com.br/mentoriaamparo.html</loc>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://monicadamiao.com.br/autoterapiaamparo.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://monicadamiao.com.br/movimentoamparo.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://monicadamiao.com.br/facilitadoraamparo.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://monicadamiao.com.br/palestrasamparo.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://monicadamiao.com.br/servicosamparo.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://monicadamiao.com.br/termos-de-uso.html</loc>
+    <priority>0.3</priority>
   </url>
 </urlset>
