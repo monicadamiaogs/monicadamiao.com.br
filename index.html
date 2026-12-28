@@ -1,347 +1,428 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-br">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Terapia Para Ansiedade | Tratamento Para Burnout | Alívio da Exaustão Emocional</title>
-<meta name="description" content="Terapia Para Ansiedade, Terapia Para Exaustão Emocional - Agende sua Sessão de Avaliação Emocional com Mônica Damião. Supere bloqueios, entenda seus padrões e conquiste clareza mental para decisões mais seguras.">
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
 
-<link rel="icon" type="image/x-icon" href="favicon.ico">
-
-<meta name="msvalidate.01" content="768B4E022100F9136A916CAECB1D8410" />
-<link rel="canonical" href="https://monicadamiao.com.br/" />
-
-<meta property="og:title" content="Mônica Damião | Sessão de Acolhimento Emocional">
-<meta property="og:description" content="Identifique bloqueios e conquiste clareza para decisões maduras.">
-<meta property="og:image" content="https://monicadamiao.com.br/monica-executiva.png">
-<meta property="og:url" content="https://monicadamiao.com.br/">
-
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
-
+<title>Mônica Damião | Saúde Emocional, NR-01 e Método AMPARO</title>
+<meta name="description" content="Mônica Damião, terapeuta em Brasília/DF e online. Atendimento individual, O Novo Eu Corporativo para empresas, comunidade de mulheres, autoterapia, palestras e treinamentos." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet" />
 <style>
+  :root{
+    --bg:#152d2e;
+    --bg-2:#102324;
+    --panel:#1b383a;
+    --panel-2:#204244;
+    --green:#4e756d;
+    --green-soft:#8fb8ad;
+    --ink:#f5f5f5;
+    --muted:#c9d8d3;
+    --faint:#9db8b1;
+    --line:rgba(143,184,173,.28);
+    --gold:#c9a86a;
+    --wa:#25d366;
+    --radius:20px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-size:17px;line-height:1.65;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+  }
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.15;margin:0;font-weight:600}
+  p{margin:0}
+  .wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+  @media (max-width:560px){.wrap{width:calc(100% - 36px)}}
 
-body {
-margin:0;
-background-color:#152d2e;
-color:#f5f5f5;
-font-family:'Inter',sans-serif;
-line-height:1.9;
--webkit-font-smoothing:antialiased;
-}
+  /* ---------- Topo ---------- */
+  header{
+    position:sticky;top:0;z-index:20;
+    background:rgba(21,45,46,.92);backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .topbar{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 0;flex-wrap:wrap}
+  .brand{text-decoration:none;display:flex;flex-direction:column;line-height:1.2;padding:4px 0}
+  .brand strong{font-family:"Playfair Display",Georgia,serif;font-size:1.45rem;font-weight:700;letter-spacing:.01em}
+  .brand span{font-size:.78rem;color:var(--green-soft);letter-spacing:.14em;text-transform:uppercase}
+  nav{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+  nav a{
+    text-decoration:none;font-size:.95rem;font-weight:500;color:var(--muted);
+    padding:10px 12px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center;
+  }
+  nav a:hover{color:#fff;background:rgba(143,184,173,.14)}
+  nav a.nav-wa{background:var(--green);color:#fff;font-weight:600;padding-inline:18px}
+  nav a.nav-wa:hover{background:#5d867d}
+  @media (max-width:820px){
+    header{position:static}
+    .topbar{flex-direction:column;align-items:flex-start;gap:6px;padding:12px 0 10px}
+    nav{margin-inline:-8px}
+    nav a{padding:9px 10px;font-size:.92rem}
+  }
 
-.container {
-max-width:860px;
-margin:auto;
-padding:90px 30px;
-}
+  /* ---------- Hero ---------- */
+  .hero{position:relative;overflow:hidden;background:
+    radial-gradient(720px 460px at 88% -10%,rgba(78,117,109,.55),transparent 65%),
+    radial-gradient(560px 420px at -12% 110%,rgba(78,117,109,.35),transparent 65%),
+    linear-gradient(180deg,var(--bg) 0%,var(--bg-2) 100%);}
+  .hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:56px;align-items:center;padding:72px 0 84px}
+  .seal{
+    display:inline-flex;align-items:center;gap:9px;
+    border:1px solid var(--line);border-radius:999px;padding:8px 16px;
+    font-size:.85rem;font-weight:600;letter-spacing:.06em;color:var(--green-soft);
+    background:rgba(143,184,173,.08);margin-bottom:26px;
+  }
+  .seal::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--gold);flex:none}
+  .hero h1{font-size:clamp(2.6rem,6vw,4.3rem);font-weight:700;letter-spacing:-.01em}
+  .hero h1 em{font-style:italic;color:var(--green-soft)}
+  .hero .lead{margin-top:24px;font-size:1.16rem;color:var(--muted);max-width:34rem}
+  .hero .lead strong{color:#fff;font-weight:600}
+  .cta-row{display:flex;gap:14px;flex-wrap:wrap;margin-top:36px}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:10px;
+    min-height:54px;padding:14px 28px;border-radius:999px;text-decoration:none;
+    font-weight:600;font-size:1.02rem;border:1px solid transparent;transition:background .2s,border-color .2s,transform .2s;
+  }
+  .btn:hover{transform:translateY(-1px)}
+  .btn-primary{background:var(--green);color:#fff}
+  .btn-primary:hover{background:#5d867d}
+  .btn-ghost{border-color:var(--line);color:#fff;background:rgba(245,245,245,.04)}
+  .btn-ghost:hover{border-color:var(--green-soft);background:rgba(143,184,173,.12)}
+  .btn-wa{background:var(--wa);color:#0b2e1a}
+  .btn-wa:hover{background:#3be07c}
+  .hero-note{margin-top:22px;font-size:.94rem;color:var(--faint)}
+  .hero-photo{position:relative}
+  .hero-photo img{
+    width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top center;
+    border-radius:28px;border:1px solid var(--line);
+    box-shadow:0 30px 70px rgba(0,0,0,.45);
+  }
+  .hero-card{
+    position:absolute;left:-26px;bottom:34px;max-width:290px;
+    background:rgba(16,35,36,.92);border:1px solid var(--line);border-radius:16px;
+    padding:16px 20px;backdrop-filter:blur(8px);
+  }
+  .hero-card p{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-size:1.08rem;line-height:1.4;color:#fff}
+  .hero-card span{display:block;margin-top:6px;font-size:.82rem;color:var(--green-soft);letter-spacing:.08em;text-transform:uppercase}
+  @media (max-width:900px){
+    .hero-grid{grid-template-columns:1fr;gap:40px;padding:48px 0 64px}
+    .hero-photo{max-width:480px}
+    .hero-card{left:16px;bottom:16px}
+  }
+  @media (max-width:560px){
+    .cta-row .btn{flex:1 1 100%}
+    .hero .lead{font-size:1.08rem}
+  }
 
-.fade {
-opacity:0;
-transform:translateY(30px);
-transition:all 1.2s ease;
-}
+  /* ---------- Seções ---------- */
+  section{padding:84px 0}
+  .section-head{max-width:44rem;margin-bottom:46px}
+  .section-head h2{font-size:clamp(2rem,4.4vw,2.9rem);color:#fff}
+  .section-head h2 em{font-style:italic;color:var(--green-soft)}
+  .section-head p{margin-top:16px;color:var(--muted);font-size:1.08rem}
+  .rule{width:64px;height:2px;background:var(--gold);border-radius:2px;margin-bottom:22px}
+  @media (max-width:640px){section{padding:60px 0}}
 
-.fade.visible {
-opacity:1;
-transform:translateY(0);
-}
+  /* ---------- Cartões de serviços ---------- */
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .card{
+    background:linear-gradient(180deg,var(--panel-2),var(--panel));
+    border:1px solid var(--line);border-radius:var(--radius);
+    padding:30px 28px;display:flex;flex-direction:column;gap:14px;
+  }
+  .card .tag{
+    align-self:flex-start;font-size:.76rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--green-soft);border:1px solid var(--line);border-radius:999px;padding:5px 12px;
+  }
+  .card h3{font-size:1.55rem;color:#fff}
+  .card p{color:var(--muted);font-size:1rem;flex:1}
+  .card p strong{color:#fff;font-weight:600}
+  .card .quote{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-size:1.12rem;color:var(--green-soft);flex:none}
+  .card a.more{
+    display:inline-flex;align-items:center;gap:8px;min-height:44px;
+    font-weight:600;color:#fff;text-decoration:none;
+  }
+  .card a.more::after{content:"→";color:var(--gold);transition:transform .2s}
+  .card a.more:hover::after{transform:translateX(4px)}
+  .card.featured{border-color:rgba(201,168,106,.55);background:linear-gradient(180deg,#24484a,var(--panel))}
+  @media (max-width:980px){.cards{grid-template-columns:repeat(2,1fr)}}
+  @media (max-width:620px){.cards{grid-template-columns:1fr}}
 
-h1,h2,h3{
-font-family:'Playfair Display',serif;
-font-weight:400;
-letter-spacing:0.5px;
-}
+  /* ---------- Sobre ---------- */
+  .about{background:var(--bg-2);border-block:1px solid var(--line)}
+  .about-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:56px;align-items:center}
+  .about-photo img{
+    width:100%;aspect-ratio:4/4.4;object-fit:cover;object-position:top center;
+    border-radius:28px;border:1px solid var(--line);box-shadow:0 30px 70px rgba(0,0,0,.4);
+  }
+  .about h2{font-size:clamp(2rem,4.4vw,2.9rem)}
+  .about h2 em{font-style:italic;color:var(--green-soft)}
+  .about .text p{margin-top:18px;color:var(--muted);font-size:1.08rem}
+  .about .text p strong{color:#fff;font-weight:600}
+  .about .assinatura{margin-top:28px;font-family:"Playfair Display",Georgia,serif;font-style:italic;font-size:1.35rem;color:var(--green-soft)}
+  .pillars{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+  .pillars span{border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:.92rem;color:var(--muted)}
+  @media (max-width:900px){
+    .about-grid{grid-template-columns:1fr;gap:38px}
+    .about-photo{max-width:480px}
+  }
 
-h1{
-font-size:44px;
-text-align:center;
-margin-bottom:25px;
-}
+  /* ---------- Blog ---------- */
+  .posts{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .post{
+    border:1px solid var(--line);border-radius:var(--radius);padding:30px 28px;
+    display:flex;flex-direction:column;gap:14px;background:rgba(245,245,245,.025);
+  }
+  .post .tag{font-size:.76rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+  .post h3{font-size:1.42rem;color:#fff}
+  .post p{color:var(--muted);flex:1}
+  .post a.more{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:600;color:#fff;text-decoration:none}
+  .post a.more::after{content:"→";color:var(--gold);transition:transform .2s}
+  .post a.more:hover::after{transform:translateX(4px)}
+  .blog-all{margin-top:34px}
+  @media (max-width:980px){.posts{grid-template-columns:1fr 1fr}}
+  @media (max-width:620px){.posts{grid-template-columns:1fr}}
 
-h2{
-font-size:30px;
-margin-top:90px;
-margin-bottom:25px;
-position:relative;
-}
+  /* ---------- Chamada final ---------- */
+  .final{
+    background:
+      radial-gradient(640px 380px at 50% -20%,rgba(78,117,109,.6),transparent 65%),
+      var(--bg-2);
+    border-top:1px solid var(--line);text-align:center;
+  }
+  .final h2{font-size:clamp(2.1rem,5vw,3.2rem);max-width:22ch;margin-inline:auto}
+  .final h2 em{font-style:italic;color:var(--green-soft)}
+  .final p{margin:20px auto 0;color:var(--muted);font-size:1.12rem;max-width:38rem}
+  .final .cta-row{justify-content:center}
+  @media (max-width:560px){.final .cta-row .btn{flex:1 1 100%}}
 
-h2:after{
-content:"";
-display:block;
-width:60px;
-height:2px;
-background:#4e756d;
-margin-top:12px;
-}
+  footer{border-top:1px solid var(--line);padding:38px 0 46px;background:var(--bg-2)}
+  .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:flex-start}
+  .foot .brand strong{font-size:1.25rem}
+  .foot nav a{font-size:.92rem;padding:8px 10px}
+  .copy{margin-top:26px;font-size:.9rem;color:var(--faint);display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+  .preview-note{color:var(--gold)}
 
-p,li{
-font-size:17px;
-font-weight:300;
-}
-
-.hero{
-text-align:center;
-margin-bottom:90px;
-}
-
-.hero img{
-width:220px;
-border-radius:16px;
-margin-bottom:35px;
-border:1px solid #4e756d;
-}
-
-.section-image{
-text-align:center;
-margin:60px 0;
-}
-
-.section-image img{
-width:45%;
-max-width:320px;
-border-radius:16px;
-border:1px solid #4e756d;
-}
-
-.video iframe{
-border-radius:12px;
-}
-
-.highlight{
-font-style:italic;
-font-size:19px;
-text-align:center;
-margin:50px 0;
-color:#4e756d;
-}
-
-.cta{
-text-align:center;
-margin-top:80px;
-}
-
-.whatsapp{
-display:inline-block;
-padding:22px 55px;
-background-color:#4e756d;
-color:#ffffff;
-text-decoration:none;
-font-size:18px;
-border-radius:10px;
-letter-spacing:1px;
-transition:all .3s ease;
-box-shadow:0 10px 30px rgba(0,0,0,0.35);
-}
-
-.whatsapp:hover{
-transform:translateY(-4px);
-background-color:#ffffff;
-color:#152d2e;
-}
-
-.blog-preview{
-margin-top:100px;
-padding:40px;
-border:1px solid #4e756d;
-border-radius:16px;
-text-align:center;
-}
-
-.blog-link{
-color:#f5f5f5;
-text-decoration:underline;
-font-weight:500;
-}
-
-.footer{
-text-align:center;
-margin-top:120px;
-font-size:13px;
-color:#4e756d;
-font-weight:300;
-}
-
-.footer a{
-color:#f5f5f5;
-text-decoration:none;
-opacity:.8;
-}
-
-.footer a:hover{
-color:#4e756d;
-}
-
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .btn,.card a.more::after,.post a.more::after{transition:none}
+  }
 </style>
+<link rel="canonical" href="https://monicadamiao.com.br/">
+<link rel="icon" href="favicon.ico">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Mônica Damião">
+<meta property="og:title" content="Mônica Damião | Saúde Emocional, NR-01 e Método AMPARO">
+<meta property="og:description" content="Mônica Damião, terapeuta em Brasília/DF e online. Atendimento individual, O Novo Eu Corporativo para empresas, comunidade de mulheres, autoterapia, palestras e treinamentos.">
+<meta property="og:url" content="https://monicadamiao.com.br/">
+<meta property="og:image" content="https://monicadamiao.com.br/monica-executiva.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Mônica Damião | Saúde Emocional, NR-01 e Método AMPARO", "description": "Mônica Damião, terapeuta em Brasília/DF e online. Atendimento individual, O Novo Eu Corporativo para empresas, comunidade de mulheres, autoterapia, palestras e treinamentos.", "url": "https://monicadamiao.com.br/", "inLanguage": "pt-BR", "author": {"@type": "Person", "name": "Mônica Damião", "url": "https://monicadamiao.com.br/"}}</script>
 </head>
-
 <body>
 
-<div class="container">
+<header>
+  <div class="wrap topbar">
+    <a class="brand" href="#inicio" aria-label="Mônica Damião, início">
+      <strong>Mônica Damião</strong>
+      <span>Terapeuta · Brasília/DF</span>
+    </a>
+    <nav aria-label="Menu principal">
+      <a href="https://monicadamiao.com.br/onovoeu.html">Para empresas</a>
+      <a href="https://monicadamiao.com.br/mentoriaamparo.html">Método AMPARO</a>
+      <a href="https://monicadamiao.com.br/comunidade-maee.html">Comunidade</a>
+      <a href="https://monicadamiao.com.br/autoterapiaamparo.html">Autoterapia</a>
+      <a href="https://monicadamiao.com.br/blog.html">Blog</a>
+      <a class="nav-wa" href="https://wa.me/5561993990616">WhatsApp</a>
+    </nav>
+  </div>
+</header>
 
-<div class="hero fade">
-<img src="monica-executiva.png" alt="Terapeuta Mônica Damião pronta e preparada para realizar sua Sessão de Acolhimento Emocional">
-<h1>Terapia Para Ansiedade | Burnout | Exaustão Emocional</h1>
-<p>Procurando Terapia Para Ansiedade? Precisa de Tratamento Para o Burnout?</p>
-<p>Quer Aliviar a Sua Exaustão Emocional?</p>
-<h2><b>Agende uma Sessão de Acolhimento Emocional inicial</b></h2>  
-</div>
+<main id="inicio">
 
-<div class="fade">
-<p>Existem momentos em que a emoção deixa de ser apenas sentimento e passa a interferir diretamente na qualidade das suas decisões, relações e posicionamentos.</p>
+  <!-- Hero -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="seal">Saúde emocional · NR-01 · Brasília/DF e online</p>
+        <h1>Mente em paz.<br /><em>Equipes em harmonia.</em></h1>
+        <p class="lead">Sou <strong>Mônica Damião</strong>, terapeuta em Brasília/DF, com atendimento presencial e online. Ajudo pessoas a saírem da ansiedade, do burnout e das travas emocionais, e empresas a desenvolverem as pessoas que executam os processos, em sintonia com as exigências psicossociais da NR-01.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://monicadamiao.com.br/onovoeu.html">Sou empresa</a>
+          <a class="btn btn-ghost" href="https://monicadamiao.com.br/mentoriaamparo.html">Busco atendimento</a>
+        </div>
+        <p class="hero-note">Atendimento individual, programa para empresas, comunidade de mulheres e autoterapia guiada. Escolha o caminho que combina com o seu momento.</p>
+      </div>
+      <div class="hero-photo">
+        <img src="https://monicadamiao.com.br/monica-executiva.jpg" alt="Mônica Damião, terapeuta, em retrato profissional" />
+        <div class="hero-card">
+          <p>“Mude o seu pensar. Transforme o seu sentir.”</p>
+          <span>Método AMPARO</span>
+        </div>
+      </div>
+    </div>
+  </div>
 
-<p>A Sessão de Acolhimento Emocional foi estruturada para organizar aquilo que hoje está confuso — trazendo análise, clareza e direcionamento consciente.</p>
-</div>
+  <!-- Serviços -->
+  <section id="servicos" aria-labelledby="servicos-titulo">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="rule"></div>
+        <h2 id="servicos-titulo">Como posso <em>ajudar você</em></h2>
+        <p>Para a sua empresa, para a sua mente ou para a sua caminhada entre mulheres: cada caminho foi desenhado para um momento diferente da vida.</p>
+      </div>
 
-<div class="fade">
-<h2>Para quem é esta sessão</h2>
-<ul>
-<b>PARA QUEM SOFRE COM ANSIEDADE</b> 
-<li><b>Para quem vive com a mente acelerada </b>e não consegue se desligar das preocupações nem na hora de dormir.</li>
-<li><b>Para quem precisa aprender a controlar crises de ansiedade</b> e o medo constante do futuro.</li>
-<li><b>Para quem sente sintomas físicos da ansiedade</b> no dia a dia, como aperto no peito, falta de ar ou inquietação.</li>
-<li><b>Para quem sente que perdeu o controle dos próprios pensamentos</b> e vive em um estado de alerta constante.</li>
-</ul>
-<ul>
-<B>PARA QUEM SENTE EXAUSTÃO EMOCIONAL E BURNOUT</B>  
-<li><b>Para quem sente um cansaço mental extremo</b> que não melhora mesmo após um final de semana de descanso.</li>
-<li><b>Para profissionais que estão no limite do esgotamento</b> e desconfiam que estão desenvolvendo a Síndrome de Burnout.</li>
-<li><b>Para quem acorda sem energia para trabalhar</b> e sente um peso no peito só de olhar para a rotina diária.</li>
-<li><b>Para quem percebeu que o estresse profissional</b> está afetando a saúde física, o humor e as relações familiares.</li>
-</ul>
-<ul>
-<B>PARA QUEM BUSCA PRATICIDADE E ACOLHIMENTO</B>  
-<li><b>Para quem quer entender o que está sentindo</b> e busca um diagnóstico inicial claro sobre seu estado emocional.</li>
-<li><b>Para quem procura terapia online para ansiedade</b> com foco em ferramentas práticas para o dia a dia.</li>
-<li><b>Para quem decidiu que não dá mais para carregar esse peso sozinha</b> e quer um primeiro passo seguro e acolhedor.</li>
-<li><b>Para quem não quer só desabafar,</b> mas quer mudança estrutural na sua forma de pensar.</li>
-</ul>
-</ul>
-</div>
+      <div class="cards">
+        <article class="card featured">
+          <span class="tag">Para empresas</span>
+          <h3>O Novo Eu Corporativo</h3>
+          <p class="quote">“Sua empresa pode ter processos excelentes. Mas quem executa são as pessoas.”</p>
+          <p>Desenvolvimento estruturado de competências humanas aplicadas ao trabalho, para equipes e lideranças, em diálogo com os riscos psicossociais da NR-01. Não é palestra motivacional, nem terapia: é <strong>Saber, Saber Fazer e Fazer</strong>.</p>
+          <a class="more" href="https://monicadamiao.com.br/onovoeu.html">Conhecer o programa</a>
+        </article>
 
-<div class="fade">
-<h2>O que você irá compreender nesta primeira sessão:</h2>
-<ul>
-<li><b>O diagnóstico do seu cansaço:</b> se o que você sente é estresse passageiro ou esgotamento extremo (Burnout).</li>
-<li><b>Os gatilhos da sua ansiedade:</b> o que faz sua mente acelerar e como desarmar esses pensamentos.</li>
-<li><b>Técnicas de alívio imediato:</b> ferramentas práticas para controlar crises e recuperar o foco no dia a dia.</li>
-<li><b>O mapa da sua recuperação:</b> os passos exatos que precisamos dar para você voltar a ter energia e paz mental.</li>
-<li><b>Desenvolver o dizer "NÃO!":</b> vai compreender porque precisa colocar limites nas pessoas.</li>
-</ul>
-</div>
+        <article class="card">
+          <span class="tag">Atendimento individual</span>
+          <h3>Método AMPARO</h3>
+          <p>Mentoria terapêutica individual para quem vive <strong>ansiedade, burnout e travas emocionais</strong> e quer reorganizar a mente com direcionamento, acolhimento e um caminho claro, presencial em Brasília/DF ou online.</p>
+          <a class="more" href="https://monicadamiao.com.br/mentoriaamparo.html">Conhecer o método</a>
+        </article>
 
-<div class="fade">
-<h2>Como a Sessão de Acolhimento Emocional ajuda na sua Tomada de Decisão</h2>
-<p>A sessão é conduzida de forma analítica, objetiva e estruturada.</p>
+        <article class="card">
+          <span class="tag">Comunidade de mulheres</span>
+          <h3>MAEE · AMPARO Entre Elas</h3>
+          <p>O <strong>Movimento AMPARO Entre Elas</strong> é a comunidade de mulheres da Mônica, com encontros online e a <strong>Sala de Escuta</strong>: um espaço para desabafar sem julgamento, falar ou só ouvir, do seu jeito.</p>
+          <a class="more" href="https://monicadamiao.com.br/comunidade-maee.html">Conhecer a comunidade</a>
+        </article>
 
-<p>Ao final, você terá clareza sobre sua dinâmica emocional atual e poderá decidir conscientemente se deseja aprofundar o processo por meio de uma mentoria contínua.</p>
-</div>
+        <article class="card">
+          <span class="tag">Faça você mesma</span>
+          <h3>Protocolo AMPARO de Autoterapia</h3>
+          <p>Um protocolo guiado, no seu ritmo, com <strong>12 reprogramações mentais em áudios de PNL</strong>, mapeamento das 10 travas mentais e a Tríade do Bem-Estar: sono, alimentação e movimento.</p>
+          <a class="more" href="https://monicadamiao.com.br/autoterapiaamparo.html">Começar a autoterapia</a>
+        </article>
 
-<div class="fade video">
-<h2>Depoimentos - Vídeos Reais</h2>
+        <article class="card">
+          <span class="tag">Eventos e equipes</span>
+          <h3>Palestras e treinamentos</h3>
+          <p>Palestras e treinamentos sobre <strong>ansiedade, depressão, burnout e saúde emocional no trabalho</strong>, com ferramentas práticas para equipes, lideranças e eventos.</p>
+          <a class="more" href="https://monicadamiao.com.br/palestrasamparo.html">Ver temas de palestras</a>
+        </article>
 
-<iframe width="100%" height="420"
-src="https://www.youtube.com/embed/Vh7DhEYh0iM"
-frameborder="0" allowfullscreen>
-</iframe>
-</div>
+        <article class="card">
+          <span class="tag">Primeiro passo</span>
+          <h3>Sessão de Acolhimento Emocional</h3>
+          <p>Não sabe por onde começar? A <strong>Sessão de Acolhimento Emocional</strong> é a porta de entrada do Método AMPARO: um primeiro encontro para ser ouvida e entender o melhor caminho para você.</p>
+          <a class="more" href="https://monicadamiao.com.br/sessao-acolhimento-emocional.html">Conhecer a sessão</a>
+        </article>
+      </div>
+    </div>
+  </section>
 
-<div class="fade">
+  <!-- Sobre -->
+  <section class="about" id="sobre" aria-labelledby="sobre-titulo">
+    <div class="wrap about-grid">
+      <div class="about-photo">
+        <img src="https://monicadamiao.com.br/monica-palestra.png" alt="Mônica Damião palestrando para uma plateia" />
+      </div>
+      <div class="text">
+        <div class="rule"></div>
+        <h2 id="sobre-titulo">Sobre a <em>Mônica</em></h2>
+        <p><strong>Mônica Damião</strong> é terapeuta em Brasília/DF, com atendimento presencial e online, e criadora do <strong>Método AMPARO</strong>, mentoria terapêutica individual para quem quer sair da mente agitada e das travas emocionais.</p>
+        <p>Para empresas, criou <strong>O Novo Eu Corporativo</strong>, programa de desenvolvimento humano aplicado ao trabalho que conversa com as exigências da NR-01 sobre riscos psicossociais. Para as mulheres, conduz o <strong>Movimento AMPARO Entre Elas</strong> e a Sala de Escuta, um espaço de partilha e acolhimento.</p>
+        <p>O fio que une tudo é o mesmo: processos, metas e planos só funcionam quando as pessoas estão bem por dentro.</p>
+        <div class="pillars">
+          <span>Atendimento presencial e online</span>
+          <span>Saúde emocional</span>
+          <span>NR-01 e riscos psicossociais</span>
+          <span>Palestras</span>
+        </div>
+        <p class="assinatura">Mônica Damião</p>
+      </div>
+    </div>
+  </section>
 
-<h2>Sobre a Mentoria</h2>
+  <!-- Blog -->
+  <section id="blog" aria-labelledby="blog-titulo">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="rule"></div>
+        <h2 id="blog-titulo">Do <em>blog</em></h2>
+        <p>Artigos e reflexões sobre clareza emocional, para você e para a sua empresa.</p>
+      </div>
 
-<p>Atuo como mentora emocional estratégica, conduzindo processos de análise profunda para pessoas que desejam tomar decisões com clareza, segurança e maturidade emocional.</p>
+      <div class="posts">
+        <article class="post">
+          <span class="tag">Empresas · NR-01</span>
+          <h3>NR-01 e riscos psicossociais: por que papel assinado não resolve equipe em guerra</h3>
+          <p>Documento organizado não muda comportamento. Entenda o que a NR-01 pede e por que desenvolver pessoas sustenta o plano de ação.</p>
+          <a class="more" href="https://monicadamiao.com.br/nr-01-riscos-psicossociais.html">Ler o artigo</a>
+        </article>
 
-<p>Meu trabalho integra escuta qualificada, leitura analítica de padrões comportamentais e direcionamento estruturado — permitindo que você compreenda não apenas o que sente, mas como suas emoções influenciam suas escolhas.</p>
+        <article class="post">
+          <span class="tag">Mente e ansiedade</span>
+          <h3>Mente agitada? Como a análise emocional ajuda a organizar o caos interno</h3>
+          <p>Entenda por que a agitação mental ocorre e como a clareza é o maior antídoto para a ansiedade.</p>
+          <a class="more" href="https://monicadamiao.com.br/mente-agitada-caos-interno.html">Ler o artigo</a>
+        </article>
 
-<p>Desenvolvi um método próprio de avaliação emocional que une profundidade, racionalidade e responsabilidade afetiva.</p>
+        <article class="post">
+          <span class="tag">Bloqueios emocionais</span>
+          <h3>Como identificar e destravar bloqueios emocionais que impedem sua paz</h3>
+          <p>Aprenda a reconhecer os sinais de bloqueios que travam suas decisões e sua evolução pessoal.</p>
+          <a class="more" href="https://monicadamiao.com.br/blog-bloqueios-emocionais.html">Ler o artigo</a>
+        </article>
+      </div>
 
-<h2>
-<p>Não se trata apenas de falar sobre sentimentos.</p>  
-<p>Trata-se de organizar internamente para decidir externamente com firmeza.</p>
-</h2>
+      <div class="blog-all">
+        <a class="btn btn-ghost" href="https://monicadamiao.com.br/blog.html">Ver todos os artigos</a>
+      </div>
+    </div>
+  </section>
 
-<div class="section-image">
-<img src="monica-palestra.png" alt="Terapeuta Mônica Damião em palestra sobre as dores ocultas que geram a ansiedade">
-</div>
+  <!-- Chamada final -->
+  <section class="final" aria-labelledby="final-titulo">
+    <div class="wrap">
+      <h2 id="final-titulo">Pronta para dar o <em>primeiro passo?</em></h2>
+      <p>Seja para cuidar da sua mente, da sua equipe ou para encontrar um espaço de escuta entre mulheres, me chame no WhatsApp e conversamos sobre o melhor caminho para você.</p>
+      <div class="cta-row">
+        <a class="btn btn-wa" href="https://wa.me/5561993990616">Falar no WhatsApp</a>
+        <a class="btn btn-ghost" href="https://monicadamiao.com.br/onovoeu.html">Sou empresa</a>
+      </div>
+    </div>
+  </section>
 
-<p><strong>
-Os atendimentos são conduzidos com número restrito de vagas, priorizando qualidade, profundidade e acompanhamento estruturado.
-</strong></p>
+</main>
 
-</div>
-
-<div class="cta fade">
-
-<a class="whatsapp"
-href="https://wa.me/5561993990616?text=Olá%20Mônica!%20Vi%20seu%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20a%20Avaliação%20Emocional%20Estratégica."
-target="_blank">
-
-Quero agendar minha Sessão de Acolhimento Emocional
-
-</a>
-
-</div>
-
-<div class="blog-preview fade">
-
-<h3>Conteúdo & Estratégia Emocional</h3>
-
-<p>
-Explore artigos sobre clareza, tomada de decisão e equilíbrio emocional.
-</p>
-
-<a href="blog.html" class="blog-link">
-Acessar meu Blog →
-</a>
-
-</div>
-
-<div class="footer fade">
-
-<p>
-© <span id="year"></span> Mônica Damião | Método AMPARO | Mentoria Emocional Estratégica
-</p>
-
-<p>
-Todos os direitos reservados.
-</p>
-
-<p>
-<a href="termos-de-uso.html">Termos de Uso</a>
-</p>
-
-</div>
-
-</div>
-
-<script>
-
-document.getElementById("year").textContent = new Date().getFullYear();
-
-const faders=document.querySelectorAll('.fade');
-
-const appearOptions={threshold:0.2};
-
-const appearOnScroll=new IntersectionObserver(function(entries,observer){
-
-entries.forEach(entry=>{
-
-if(!entry.isIntersecting) return;
-
-entry.target.classList.add('visible');
-
-observer.unobserve(entry.target);
-
-});
-
-},appearOptions);
-
-faders.forEach(fader=>{
-appearOnScroll.observe(fader);
-});
-
-</script>
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <a class="brand" href="#inicio">
+        <strong>Mônica Damião</strong>
+        <span>Saúde emocional · NR-01 · DF</span>
+      </a>
+      <nav aria-label="Menu do rodapé">
+        <a href="https://monicadamiao.com.br/onovoeu.html">Para empresas</a>
+        <a href="https://monicadamiao.com.br/mentoriaamparo.html">Método AMPARO</a>
+        <a href="https://monicadamiao.com.br/comunidade-maee.html">Comunidade</a>
+        <a href="https://monicadamiao.com.br/autoterapiaamparo.html">Autoterapia</a>
+        <a href="https://monicadamiao.com.br/blog.html">Blog</a>
+        <a href="https://wa.me/5561993990616">WhatsApp</a>
+      </nav>
+    </div>
+    <div class="copy">
+      <span>© 2026 Mônica Damião · Todos os direitos reservados · Brasília/DF e online</span>
+      <span class="preview-note">Mônica Damião · Terapeuta e facilitadora · Brasília/DF · presencial e online</span>
+    </div>
+  </div>
+</footer>
 
 </body>
 </html>
-

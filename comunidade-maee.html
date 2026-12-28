@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    
+    <title>MAEE · Movimento AMPARO Entre Elas | Comunidade de Mulheres</title>
+    <meta name="description" content="Comunidade de mulheres criada por Mônica Damião, terapeuta, para acolhimento, escuta, fortalecimento emocional e reconexão com a própria presença, força e confiança." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root{
+        --bg:#152d2e;
+        --bg-2:#1a383a;
+        --verde:#4e756d;
+        --titulo:#8fb8ad;
+        --texto:#f5f5f5;
+        --texto-suave:#cfdedb;
+        --dourado:#c9a86a;
+        --linha:rgba(143,184,173,.28);
+        --cartao:rgba(245,245,245,.045);
+      }
+      *{box-sizing:border-box}
+      html{scroll-behavior:smooth}
+      body{
+        margin:0;
+        background:var(--bg);
+        color:var(--texto);
+        font-family:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+        font-size:17px;
+        line-height:1.65;
+        padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+      }
+      h1,h2,h3{font-family:"Playfair Display",Georgia,serif;color:var(--titulo);line-height:1.18;margin:0}
+      p{margin:0}
+      a{color:inherit}
+      .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+
+      /* ---------- Topo / menu ---------- */
+      header{
+        position:sticky;top:0;z-index:20;
+        background:rgba(21,45,46,.94);
+        backdrop-filter:blur(8px);
+        border-bottom:1px solid var(--linha);
+      }
+      .topo{
+        display:flex;align-items:center;justify-content:space-between;gap:18px;
+        padding-top:12px;padding-bottom:12px;flex-wrap:wrap;
+      }
+      .marca{
+        font-family:"Playfair Display",Georgia,serif;
+        font-size:1.35rem;font-weight:700;color:var(--texto);
+        text-decoration:none;letter-spacing:.01em;
+        display:inline-flex;align-items:center;gap:10px;min-height:40px;
+      }
+      .marca small{
+        display:block;font-family:"Inter",sans-serif;font-size:.68rem;font-weight:600;
+        letter-spacing:.18em;text-transform:uppercase;color:var(--titulo);
+      }
+      nav{display:flex;flex-wrap:wrap;gap:4px 6px}
+      nav a{
+        text-decoration:none;font-size:.92rem;font-weight:500;color:var(--texto-suave);
+        padding:9px 12px;border-radius:999px;min-height:40px;
+        display:inline-flex;align-items:center;
+      }
+      nav a:hover{color:#fff;background:rgba(78,117,109,.35)}
+      nav a.atual{color:#fff;background:var(--verde);font-weight:600}
+
+      /* ---------- Hero ---------- */
+      .hero{
+        position:relative;overflow:hidden;
+        background:
+          radial-gradient(720px 420px at 85% -10%,rgba(78,117,109,.55),transparent 65%),
+          radial-gradient(560px 380px at -10% 110%,rgba(201,168,106,.14),transparent 60%),
+          linear-gradient(180deg,var(--bg-2),var(--bg));
+        border-bottom:1px solid var(--linha);
+      }
+      .hero-inner{padding-top:72px;padding-bottom:64px;position:relative;z-index:1}
+      .hero h1{max-width:860px}
+      .selo{
+        display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.2em;
+        text-transform:uppercase;color:var(--dourado);
+        border:1px solid rgba(201,168,106,.55);border-radius:999px;
+        padding:7px 16px;margin-bottom:24px;
+      }
+      .hero h1{font-size:clamp(2.3rem,6vw,3.6rem);font-weight:700;color:#eaf3f1}
+      .hero h1 .destaque{color:var(--titulo);font-style:italic}
+      .hero .sub{
+        margin-top:22px;font-size:clamp(1.05rem,2.4vw,1.22rem);
+        color:var(--texto-suave);max-width:640px;
+      }
+      .hero .sub strong{color:#fff;font-weight:600}
+      .borboletas{position:absolute;right:2%;top:8%;opacity:.5;pointer-events:none}
+      @media (max-width:760px){.borboletas{display:none}}
+
+      .botao{
+        display:inline-flex;align-items:center;justify-content:center;gap:10px;
+        background:var(--verde);color:#fff;text-decoration:none;font-weight:700;
+        font-size:1.05rem;padding:16px 34px;border-radius:999px;min-height:56px;
+        border:1px solid rgba(143,184,173,.6);
+        transition:background .2s ease,transform .2s ease;
+      }
+      .botao:hover{background:#5d8a80;transform:translateY(-1px)}
+      .botao svg{flex:none}
+      .hero .botao{margin-top:34px}
+      .hero .nota{margin-top:16px;font-size:.92rem;color:var(--texto-suave)}
+
+      /* ---------- Seções ---------- */
+      section{padding:64px 0}
+      section + section{border-top:1px solid var(--linha)}
+      .rotulo{
+        font-size:.78rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;
+        color:var(--dourado);margin-bottom:14px;
+      }
+      section h2{font-size:clamp(1.8rem,4.4vw,2.5rem);font-weight:700;max-width:720px}
+      .intro{margin-top:16px;color:var(--texto-suave);max-width:700px;font-size:1.05rem}
+
+      .lista-quem{
+        list-style:none;margin:36px 0 0;padding:0;
+        display:grid;grid-template-columns:repeat(3,1fr);gap:18px;
+      }
+      .lista-quem li{
+        background:var(--cartao);border:1px solid var(--linha);border-radius:18px;
+        padding:26px 24px;font-size:1.02rem;color:var(--texto-suave);
+      }
+      .lista-quem strong{display:block;color:#fff;font-size:1.08rem;margin-bottom:8px;font-weight:600}
+
+      .grupos{
+        display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:38px;
+      }
+      .grupo{
+        background:var(--cartao);border:1px solid var(--linha);border-radius:20px;
+        padding:30px 26px;display:flex;flex-direction:column;
+      }
+      .grupo.destaque{
+        background:linear-gradient(170deg,rgba(78,117,109,.4),rgba(78,117,109,.12));
+        border-color:rgba(143,184,173,.55);
+      }
+      .grupo .icone{
+        width:52px;height:52px;border-radius:50%;
+        border:1px solid rgba(201,168,106,.6);
+        display:flex;align-items:center;justify-content:center;margin-bottom:20px;
+        color:var(--dourado);
+      }
+      .grupo h3{font-size:1.42rem;color:#eaf3f1;margin-bottom:12px}
+      .grupo p{color:var(--texto-suave);font-size:.99rem}
+      .grupo ul{margin:16px 0 0;padding:0;list-style:none}
+      .grupo ul li{
+        position:relative;padding-left:24px;margin-top:9px;
+        color:var(--texto-suave);font-size:.97rem;
+      }
+      .grupo ul li::before{
+        content:"";position:absolute;left:2px;top:.52em;width:8px;height:8px;
+        border-radius:50%;background:var(--dourado);
+      }
+      .grupo .regra{
+        margin-top:18px;padding-top:16px;border-top:1px dashed var(--linha);
+        font-size:.94rem;color:#e8dcc3;
+      }
+      .grupo .regra strong{color:var(--dourado)}
+
+      .passos{
+        list-style:none;counter-reset:passo;margin:38px 0 0;padding:0;
+        display:grid;grid-template-columns:repeat(3,1fr);gap:18px;
+      }
+      .passos li{
+        counter-increment:passo;position:relative;
+        background:var(--cartao);border:1px solid var(--linha);border-radius:18px;
+        padding:28px 24px 24px;color:var(--texto-suave);font-size:1rem;
+      }
+      .passos li::before{
+        content:counter(passo);
+        font-family:"Playfair Display",Georgia,serif;font-size:2rem;font-weight:700;
+        color:var(--dourado);display:block;margin-bottom:10px;line-height:1;
+      }
+      .passos strong{color:#fff;font-weight:600}
+      .seguranca{
+        margin-top:26px;display:flex;gap:14px;align-items:flex-start;
+        background:rgba(201,168,106,.09);border:1px solid rgba(201,168,106,.4);
+        border-radius:16px;padding:20px 22px;color:#efe6d2;font-size:1rem;max-width:820px;
+      }
+      .seguranca svg{flex:none;margin-top:3px;color:var(--dourado)}
+
+      .aviso{
+        background:linear-gradient(170deg,rgba(78,117,109,.28),rgba(78,117,109,.08));
+        border:1px solid var(--linha);border-radius:22px;padding:38px 34px;
+      }
+      .aviso h2{font-size:clamp(1.6rem,3.8vw,2.1rem)}
+      .aviso p{margin-top:16px;color:var(--texto-suave);max-width:760px;font-size:1.03rem}
+      .aviso p strong{color:#fff}
+      .link-texto{
+        display:inline-flex;align-items:center;gap:8px;margin-top:22px;
+        color:#fff;font-weight:700;text-decoration:none;min-height:44px;
+        border-bottom:2px solid var(--dourado);padding-bottom:2px;
+      }
+      .link-texto:hover{color:var(--titulo)}
+
+      .final{text-align:center}
+      .final h2{margin:0 auto;max-width:680px}
+      .final .frase{
+        font-family:"Playfair Display",Georgia,serif;font-style:italic;
+        font-size:clamp(1.2rem,3vw,1.5rem);color:var(--titulo);
+        margin:20px auto 0;max-width:620px;line-height:1.5;
+      }
+      .final .botao{margin-top:34px}
+      .final .nota{margin-top:16px;font-size:.92rem;color:var(--texto-suave)}
+
+      footer{
+        border-top:1px solid var(--linha);padding:34px 0 44px;
+        color:var(--texto-suave);font-size:.92rem;
+      }
+      .rodape{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;align-items:center}
+      .rodape .nome{font-family:"Playfair Display",Georgia,serif;font-size:1.1rem;color:var(--texto)}
+      .previa{
+        display:inline-block;border:1px dashed rgba(201,168,106,.65);color:#e8dcc3;
+        border-radius:999px;padding:7px 16px;font-size:.85rem;font-weight:600;
+      }
+
+      @media (max-width:860px){
+        .lista-quem,.grupos,.passos{grid-template-columns:1fr}
+        section{padding:48px 0}
+        .hero-inner{padding-top:52px;padding-bottom:48px}
+        .aviso{padding:30px 24px}
+        .botao{width:100%;max-width:420px}
+        .topo{justify-content:center;text-align:center}
+        nav{justify-content:center}
+        .marca{flex-direction:column;gap:2px}
+      }
+      @media (prefers-reduced-motion:reduce){
+        html{scroll-behavior:auto}
+        .botao{transition:none}
+      }
+    </style>
+  <link rel="canonical" href="https://monicadamiao.com.br/comunidade-maee.html">
+<link rel="icon" href="favicon.ico">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Mônica Damião">
+<meta property="og:title" content="MAEE · Movimento AMPARO Entre Elas | Comunidade de Mulheres">
+<meta property="og:description" content="Comunidade de mulheres com Sala de Escuta AMPARO Entre Elas e Vitrine AMPARO Entre Elas. Acolhimento, escuta e fortalecimento emocional.">
+<meta property="og:url" content="https://monicadamiao.com.br/comunidade-maee.html">
+<meta property="og:image" content="https://monicadamiao.com.br/monica-executiva.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "MAEE · Movimento AMPARO Entre Elas | Comunidade de Mulheres", "description": "Comunidade de mulheres com Sala de Escuta AMPARO Entre Elas e Vitrine AMPARO Entre Elas. Acolhimento, escuta e fortalecimento emocional.", "url": "https://monicadamiao.com.br/comunidade-maee.html", "inLanguage": "pt-BR", "author": {"@type": "Person", "name": "Mônica Damião", "url": "https://monicadamiao.com.br/"}}</script>
+</head>
+  <body>
+
+    <header>
+      <div class="wrap topo">
+        <a class="marca" href="https://monicadamiao.com.br/">
+          <span>Mônica Damião<small>Saúde Emocional</small></span>
+        </a>
+        <nav aria-label="Menu de serviços">
+          <a href="https://monicadamiao.com.br/">Início</a>
+          <a href="https://monicadamiao.com.br/onovoeu.html">O Novo Eu Corporativo</a>
+          <a href="https://monicadamiao.com.br/mentoriaamparo.html">Método AMPARO</a>
+          <a href="#comunidade" class="atual" aria-current="page">Comunidade MAEE</a>
+          <a href="https://monicadamiao.com.br/blog.html">Blog</a>
+        </nav>
+      </div>
+    </header>
+
+    <div class="hero" id="comunidade">
+      <svg class="borboletas" width="300" height="240" viewBox="0 0 300 240" fill="none" aria-hidden="true">
+        <g stroke="#8fb8ad" stroke-width="1.4" fill="rgba(143,184,173,.12)">
+          <path d="M70 60c-22-26-58-18-54 6 3 19 30 24 52 10-18 8-26 30-12 40 15 11 34-8 30-34 8 12 30 14 38 2 9-14-8-32-28-26 14-10 12-32-2-38-15-6-30 12-24 40z"/>
+          <path d="M215 150c-16-19-42-13-39 4 2 14 22 17 38 7-13 6-19 22-9 29 11 8 25-6 22-25 6 9 22 10 28 2 6-10-6-23-20-19 10-7 9-23-2-28-11-4-22 9-18 30z"/>
+          <path d="M240 45c-11-13-29-9-27 3 1 9 15 12 26 5-9 4-13 15-6 20 8 5 17-4 15-17 4 6 15 7 19 1 4-7-4-16-14-13 7-5 6-16-1-19-8-3-15 6-12 20z"/>
+        </g>
+        <g fill="#c9a86a">
+          <circle cx="150" cy="90" r="2.5"/><circle cx="120" cy="170" r="2"/><circle cx="265" cy="110" r="2"/>
+        </g>
+      </svg>
+      <div class="wrap hero-inner">
+        <span class="selo">Comunidade de mulheres</span>
+        <h1>MAEE · Movimento <span class="destaque">AMPARO Entre Elas</span></h1>
+        <p class="sub">
+          Uma comunidade criada por <strong>Mônica Damião, terapeuta</strong>, para
+          acolhimento, escuta, fortalecimento emocional e reconexão com a própria
+          presença, força e confiança. Um espaço entre mulheres, onde você não
+          precisa sustentar tudo sozinha.
+        </p>
+        <a class="botao" href="https://chat.whatsapp.com/EkQZ0Fg2lx796ldmMQFsjG" target="_blank" rel="noopener">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3z"/></svg>
+          Quero entrar na Comunidade
+        </a>
+        <p class="nota">Entrada gratuita pelo WhatsApp. As entradas são aprovadas pessoalmente pela Mônica.</p>
+      </div>
+    </div>
+
+    <main>
+      <section aria-labelledby="para-quem">
+        <div class="wrap">
+          <p class="rotulo">Para quem é</p>
+          <h2 id="para-quem">Para a mulher que cuida de todos, menos de si</h2>
+          <ul class="lista-quem">
+            <li>
+              <strong>Você sustenta tudo</strong>
+              Trabalho, família, casa, todo mundo conta com você. Mas a sua própria
+              dor você guarda em silêncio, porque não sobra espaço para ela.
+            </li>
+            <li>
+              <strong>Você precisa desabafar</strong>
+              Falar do que pesa sem ser julgada, sem receber sermão e sem precisar
+              se explicar. Só ser ouvida, com respeito.
+            </li>
+            <li>
+              <strong>Você quer se fortalecer</strong>
+              Reconectar-se com a sua presença, a sua força e a sua confiança,
+              cercada de outras mulheres que entendem o que você vive.
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section aria-labelledby="grupos">
+        <div class="wrap">
+          <p class="rotulo">Dentro da comunidade</p>
+          <h2 id="grupos">Os grupos da comunidade</h2>
+          <p class="intro">
+            A Comunidade MAEE no WhatsApp é organizada em três espaços, cada um com
+            a sua função, para que o acolhimento aconteça com ordem e segurança.
+          </p>
+
+          <div class="grupos">
+            <article class="grupo">
+              <div class="icone" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11v3l4 1 2 5h2l-2-5 9 4V5L7 10H3z"/><path d="M18 9a4 4 0 0 1 0 6"/></svg>
+              </div>
+              <h3>Avisos</h3>
+              <p>É a porta de entrada da comunidade e o canal oficial de comunicação da Mônica com todas as participantes.</p>
+              <ul>
+                <li>Boas-vindas e orientações para quem chega</li>
+                <li>Informações importantes da comunidade</li>
+                <li>Links de acesso aos encontros</li>
+              </ul>
+            </article>
+
+            <article class="grupo destaque">
+              <div class="icone" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2-5.6A8.5 8.5 0 1 1 21 11.5z"/><path d="M8.5 10.5h7M8.5 13.5h4"/></svg>
+              </div>
+              <h3>Sala de Escuta AMPARO Entre Elas</h3>
+              <p>
+                Encontro online e gratuito de acolhimento e partilha, conduzido pela
+                Mônica. Um espaço para desabafar e ser ouvida, no seu ritmo.
+              </p>
+              <ul>
+                <li>Você pode desabafar sem se identificar</li>
+                <li>Câmera desligada, se quiser</li>
+                <li>Só ouvir também pode, sem obrigação de falar</li>
+                <li>Direcionamento só se você pedir</li>
+                <li>Sem venda: aqui, ninguém tenta te vender nada</li>
+              </ul>
+            </article>
+
+            <article class="grupo">
+              <div class="icone" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V8l8-5 8 5v13"/><path d="M9 21v-6h6v6"/><path d="M2 21h20"/></svg>
+              </div>
+              <h3>Vitrine AMPARO Entre Elas</h3>
+              <p>
+                Espaço de divulgação do trabalho das participantes: quem empreende,
+                atende ou cria pode apresentar o que faz para as outras mulheres da
+                comunidade, fortalecendo umas às outras.
+              </p>
+              <p class="regra">
+                <strong>Regra expressa:</strong> a Vitrine é para divulgar o seu
+                trabalho, não para divulgação de outros grupos ou comunidades de
+                WhatsApp.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="como-entrar">
+        <div class="wrap">
+          <p class="rotulo">Passo a passo</p>
+          <h2 id="como-entrar">Como entrar</h2>
+          <ol class="passos">
+            <li>
+              <strong>Toque no botão de entrada</strong> e entre na Comunidade MAEE
+              no WhatsApp.
+            </li>
+            <li>
+              <strong>Leia as boas-vindas nos Avisos</strong>, onde estão as
+              orientações e as informações dos encontros.
+            </li>
+            <li>
+              <strong>Solicite a entrada no grupo da Sala de Escuta</strong> para
+              participar dos encontros de acolhimento e partilha.
+            </li>
+          </ol>
+          <div class="seguranca">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>
+            <p>
+              As entradas são <strong>aprovadas pessoalmente pela Mônica</strong>,
+              uma a uma, para manter o espaço seguro para todas as mulheres que
+              estão dentro.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="aviso-terapia">
+        <div class="wrap">
+          <div class="aviso">
+            <p class="rotulo">Um aviso honesto</p>
+            <h2 id="aviso-terapia">Acolhimento não substitui terapia</h2>
+            <p>
+              A Sala de Escuta é um espaço de <strong>acolhimento e partilha</strong>.
+              Ela fortalece, alivia e aproxima, mas <strong>não substitui a terapia
+              individual</strong>, onde o seu processo é olhado em profundidade, só
+              para você.
+            </p>
+            <p>
+              Se você sente que chegou a hora de cuidar da raiz do que te trava, o
+              caminho é o <strong>Método AMPARO</strong>, a mentoria terapêutica
+              individual da Mônica: mude o seu pensar, transforme o seu sentir.
+            </p>
+            <a class="link-texto" href="https://monicadamiao.com.br/mentoriaamparo.html">
+              Conhecer o Método AMPARO
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="final" aria-labelledby="chamada-final">
+        <div class="wrap">
+          <p class="rotulo">Entre Elas</p>
+          <h2 id="chamada-final">Você não precisa carregar tudo sozinha</h2>
+          <p class="frase">“Entre mulheres que se escutam, a força de uma sustenta a outra.”</p>
+          <a class="botao" href="https://chat.whatsapp.com/EkQZ0Fg2lx796ldmMQFsjG" target="_blank" rel="noopener">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3z"/></svg>
+            Quero entrar na Comunidade
+          </a>
+          <p class="nota">Comunidade gratuita no WhatsApp, com entrada aprovada pessoalmente pela Mônica.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap rodape">
+        <div>
+          <p class="nome">Mônica Damião</p>
+          <p>Terapeuta · Brasília/DF · Atendimento presencial e online</p>
+        </div>
+        <span class="previa">Mônica Damião · Terapeuta e facilitadora · Brasília/DF · presencial e online</span>
+      </div>
+    </footer>
+
+  </body>
+</html>
